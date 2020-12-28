@@ -4,7 +4,7 @@
 |id            |integer    |not null, PK    |
 |username      |string(50) |not null, unique|
 |email         |string(256)|not null, unique|
-|hashedPassword|           |not null        |
+|hashedPassword|binary     |not null        |
 |createdAt     |date       |not null        |
 |updatedAt     |date       |not null        |
 * unique index on `username`
