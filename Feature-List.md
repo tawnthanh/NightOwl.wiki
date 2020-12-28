@@ -15,5 +15,6 @@
 * Display user's list of posts
 # 7. Bonus Features
 * Edit user's posts.
+* Dashboard only shows content from people they follow
 * Tags to find post-types
 * Search specific post-types/general keywords
