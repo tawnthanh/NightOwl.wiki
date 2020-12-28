@@ -3,7 +3,7 @@
 |--------------|-----------|----------------|
 |id            |integer    |not null, PK    |
 |username      |string(50) |not null, unique|
-|email         |string(256)|not null, unique|
+|email         |string(255)|not null, unique|
 |hashedPassword|binary     |not null        |
 |createdAt     |date       |not null        |
 |updatedAt     |date       |not null        |
@@ -44,7 +44,7 @@
 |column name   | data type   | details                  |
 |--------------|-------------|--------------------------|
 |id            | integer     |not null, PK              |
-|type          | string(50)  |not null                  |
+|type          | string(50)  |not null, unique          |
 * Sequelize `belongsToMany` `Post-Contents` through `Posts` association
 
 # Likes
