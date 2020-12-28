@@ -37,8 +37,8 @@
 |id            | integer     |not null, PK              |
 |postId        | integer     |not null, FK (Posts)      |
 |fieldName     | ENUM        |                          |
-* Sequelize `hasMany` `Posts`, and `Post Types` association
-* Sequelize `belongsToMany` `Post-Types` through `Posts` association
+* Sequelize `hasMany` `Posts` association
+
 
 # Post Types
 |column name   | data type   | details                  |
