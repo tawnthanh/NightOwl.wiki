@@ -36,15 +36,16 @@
 |--------------|-------------|--------------------------|
 |id            | integer     |not null, PK              |
 |postId        | integer     |not null, FK (Posts)      |
-|postTypeId    | integer     |not null, FK (Post Types) |
 |fieldName     | ENUM        |                          |
 * Sequelize `hasMany` `Posts`, and `Post Types` association
+* Sequelize `belongsToMany` `Post-Types` through `Posts` association
 
 # Post Types
 |column name   | data type   | details                  |
 |--------------|-------------|--------------------------|
 |id            | integer     |not null, PK              |
 |type          | string(50)  |not null                  |
+* Sequelize `belongsToMany` `Post-Contents` through `Posts` association
 
 # Likes
 |column name   | data type   | details                  |
