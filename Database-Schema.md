@@ -10,7 +10,7 @@
 * unique index on `username`
 * unique index on `email`
 * Sequelize `hasMany` `Posts` association
-* Sequelize `belongsTo` `Posts`, `Reviews`, and `Likes`
+* Sequelize `belongsTo` `Posts`, `Reviews`, and `Likes` association
 
 # Posts
 |column name   | data type   | details                  |
@@ -20,7 +20,7 @@
 |postTypeId    | integer     |not null, FK (Post Types) |
 |title         | string(255) |                          |
 * Sequelize `hasMany` `Post Types` and `Users` association
-* Sequelize `belongsTo` `Post-Content`, `Reviews`, and `Likes` association
+* Sequelize `belongsTo` `Post Content`, `Post Types `Reviews`, and `Likes` association
 
 # Reviews
 |column name   | data type   | details                  |
@@ -31,7 +31,7 @@
 |review        | text        |                          |
 * Sequelize `hasMany` `Posts` and `Users` association
 
-# Post-Contents
+# Post Contents
 |column name   | data type   | details                  |
 |--------------|-------------|--------------------------|
 |id            | integer     |not null, PK              |
@@ -45,7 +45,7 @@
 |--------------|-------------|--------------------------|
 |id            | integer     |not null, PK              |
 |type          | string(50)  |not null, unique          |
-* Sequelize `belongsToMany` `Post-Contents` through `Posts` association
+* Sequelize `belongsTo` `Posts` association
 
 # Likes
 |column name   | data type   | details                  |
