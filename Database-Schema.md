@@ -9,8 +9,7 @@
 |updatedAt     |date       |not null        |
 * unique index on `username`
 * unique index on `email`
-* Sequelize `hasMany` `Posts` association
-* Sequelize `belongsTo` `Posts`, `Reviews`, and `Likes` association
+* Sequelize `hasMany` `Posts`, `Reviews`, and `Likes` association
 
 # Posts
 |column name   | data type   | details                  |
@@ -19,8 +18,8 @@
 |userId        | integer     |not null, FK (Users)      |
 |postTypeId    | integer     |not null, FK (Post Types) |
 |title         | string(255) |                          |
-* Sequelize `hasMany` `Post Types` and `Users` association
-* Sequelize `belongsTo` `Post Content`, `Post Types `Reviews`, and `Likes` association
+* Sequelize `belongsTo` `Post Types` and `Users` association
+* Sequelize `hasMany` `Post Content`, `Post Types `Reviews`, and `Likes` association
 
 # Reviews
 |column name   | data type   | details                  |
@@ -29,7 +28,7 @@
 |userId        | integer     |not null, FK (Users)      |
 |postId        | integer     |not null, FK (Post Types) |
 |review        | text        |                          |
-* Sequelize `hasMany` `Posts` and `Users` association
+* Sequelize `belongsTo` `Posts` and `Users` association
 
 # Post Contents
 |column name   | data type   | details                  |
@@ -37,7 +36,7 @@
 |id            | integer     |not null, PK              |
 |postId        | integer     |not null, FK (Posts)      |
 |fieldName     | ENUM        |                          |
-* Sequelize `hasMany` `Posts` association
+* Sequelize `belongsTo` `Posts` association
 
 
 # Post Types
@@ -45,7 +44,7 @@
 |--------------|-------------|--------------------------|
 |id            | integer     |not null, PK              |
 |type          | string(50)  |not null, unique          |
-* Sequelize `belongsTo` `Posts` association
+* Sequelize `hasMany` `Posts` association
 
 # Likes
 |column name   | data type   | details                  |
@@ -53,4 +52,4 @@
 |id            | integer     |not null, PK              |
 |postId        | integer     |not null, FK (Posts)      |
 |userId        | integer     |not null, FK (Users)      |
-* Sequelize `hasMany` `Posts`, and `Users` association
+* Sequelize `belongsTo` `Posts`, and `Users` association
