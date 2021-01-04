@@ -26,7 +26,7 @@
 |postTypeId    | INTEGER     |not null, FK (PostTypes) |
 |title         | VARCHAR(255) |                          |
 * Sequelize `belongsTo` `PostTypes` and `Users` association
-* Sequelize `hasMany` `PostContent`, `PostTypes `Reviews`, and `Likes` association
+* Sequelize `hasMany` `PostContent`, `PostTypes`, `Reviews`, and `Likes` association
 
 
 # Post Contents
